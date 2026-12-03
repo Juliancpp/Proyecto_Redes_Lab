@@ -21,3 +21,14 @@ Grupo_5_Proyecto.zip
 *.tmp
 *.swp
 *~
+
+# Evidencias academicas del informe LaTeX
+!docs/latex/**/evidencias/
+!docs/latex/**/evidencias/*.png
+
+# Archivos temporales de LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
