@@ -1,0 +1,16 @@
+# Plantilla de wg0.conf
+[Interface]
+Address = 10.5.100.1/24
+ListenPort = 51820
+MTU = 1280
+PrivateKey = <GENERADA_LOCALMENTE>
+
+[Peer]
+# iPhone
+PublicKey = <CLAVE_PUBLICA_DEL_IPHONE>
+AllowedIPs = 10.5.100.2/32
+
+[Peer]
+# Cliente contenedor
+PublicKey = <CLAVE_PUBLICA_DEL_CONTENEDOR>
+AllowedIPs = 10.5.100.3/32

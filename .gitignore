@@ -1,0 +1,23 @@
+# Material criptografico y configuraciones generadas
+.secrets/
+empresa/borde/wireguard/wg0.conf
+cliente/wireguard/
+cliente/iphone/parametros.txt
+
+# Estado generado por Containerlab
+**/clab-*/
+
+# Evidencias generadas localmente
+evidencias/
+*.pcap
+
+# Paquetes de entrega y caches
+Grupo_5_Proyecto/
+Grupo_5_Proyecto.zip
+**/__pycache__/
+**/.pytest_cache/
+**/.mypy_cache/
+**/.ruff_cache/
+*.tmp
+*.swp
+*~

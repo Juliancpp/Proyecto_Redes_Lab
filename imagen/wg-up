@@ -1,0 +1,10 @@
+#!/bin/sh
+# Levanta cada tunel que encuentre en /etc/wireguard (un archivo .conf por tunel).
+set -eu
+
+for f in /etc/wireguard/*.conf; do
+  [ -e "$f" ] || continue
+  interfaz="${f##*/}"
+  interfaz="${interfaz%.conf}"
+  ip link show "$interfaz" >/dev/null 2>&1 || wg-quick up "$f"
+done
